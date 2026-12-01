@@ -1,0 +1,80 @@
+
+    :root {
+      --sky-top: #cbe4f9;
+      --sky-bottom: #e8f3fc;
+      --surface: rgba(255, 255, 255, 0.85);
+      --text-main: #1c2833;
+      --text-muted: #566573;
+      --accent: #3b82f6;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 65%, #f7fbff 100%);
+    }
+
+    .app-wrapper {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1rem 3rem;
+    }
+
+    /* Search box */
+    .search-box {
+      max-width: 420px;
+    }
+
+    .search-box .form-control {
+      border-radius: 999px 0 0 999px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding-left: 1.15rem;
+      background: var(--surface);
+    }
+
+    .search-box .btn {
+      border-radius: 0 999px 999px 0;
+      padding: 0 1.25rem;
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Main weather hero area */
+    .temp-display {
+      font-size: clamp(3.5rem, 8vw, 5.25rem);
+      font-weight: 500;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .weather-icon-main {
+      width: 76px;
+      height: 76px;
+    }
+
+    /* Forecast strip */
+    .forecast-card {
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 1rem;
+      padding: 0.9rem 0.6rem;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(30, 64, 110, 0.06);
+      min-width: 110px;
+      flex: 1 0 auto;
+    }
+
+    .forecast-row {
+      display: flex;
+      gap: 0.75rem;
+      overflow-x: auto;
+      padding-bottom: 0.5rem;
+    }
+
+    .forecast-icon {
+      width: 40px;
+      height: 40px;
+    }
+ 
